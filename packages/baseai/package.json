@@ -89,7 +89,7 @@
 	"devDependencies": {
 		"@baseai/eslint-config": "workspace:*",
 		"@baseai/tsconfig": "workspace:*",
-		"@types/node": "^22.6.1",
+		"@types/node": "^24.8.0",
 		"tsup": "^8.3.0",
 		"tsx": "^4.19.1",
 		"typescript": "^5.6.2",
